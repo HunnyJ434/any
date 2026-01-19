@@ -646,7 +646,7 @@ def calculate_spousal_support():
 
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run(host="0.0.0.0", port=5000, debug=True)
 
 
 
@@ -686,4 +686,5 @@ if __name__ == '__main__':
 #         console.error('Error:', error);
 #     });
 # });
+
 # </script></p>
